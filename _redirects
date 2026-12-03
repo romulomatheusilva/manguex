@@ -1,0 +1,12 @@
+# Links curtos (para bio do Instagram, cartão, assinatura de e-mail)
+/whatsapp   https://wa.me/5581999927862   302
+/zap        https://wa.me/5581999927862   302
+/orcamento  /#contato     301
+/contato    /#contato     301
+/projetos   /#projetos    301
+/portfolio  /#projetos    301
+/servicos   /#servicos    301
+/painel     /painel.html  200
+/privacidade /privacidade.html 200
+# Endereço com www vai para o domínio sem www (ative quando o domínio estiver ligado)
+# https://www.manguex.com.br/*  https://manguex.com.br/:splat  301!
